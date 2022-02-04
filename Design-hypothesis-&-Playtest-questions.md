@@ -13,3 +13,4 @@ This prototype ended up being a short platformer where you must jump on obstacle
 - How easily were you able to understand/master the controls of the game?
 - How clear did you find the game's visual language to be (for example, different colors and shapes being used to differentiate elements)
 - Would you be interested in playing a longer game (with an actual narrative and better visuals, among other things) based around this core concept?
+- Do you have any suggestions on what you would improve in terms of mechanics and gameplay?
